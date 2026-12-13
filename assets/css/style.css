@@ -309,6 +309,13 @@ a { color: inherit; text-decoration: none; }
 
 .tile-body span { font-size: 13.5px; color: var(--muted); }
 
+.tile-body p.tile-desc {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
 /* posters (4:5) */
 .grid-posters { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .tile-poster .tile-media { aspect-ratio: 4 / 5; }
